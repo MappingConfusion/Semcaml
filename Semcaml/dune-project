@@ -1,0 +1,26 @@
+(lang dune 3.14)
+
+(name Semcaml)
+
+(generate_opam_files true)
+
+(source
+ (github MappingConfusion/Semcaml))
+
+(authors "MappingConfusion")
+
+(maintainers "MappingConfusion")
+
+(license LICENSE)
+
+(documentation https://github.com/MappingConfusion/Semcaml)
+
+(package
+ (name Semcaml)
+ (synopsis "A short synopsis")
+ (description "A longer description")
+ (depends ocaml dune)
+ (tags
+  (topics "to describe" your project)))
+
+; See the complete stanza docs at https://dune.readthedocs.io/en/stable/dune-files.html#dune-project

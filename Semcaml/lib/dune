@@ -1,0 +1,3 @@
+(library
+ (name Semcaml)
+ (libraries yojson cohttp-lwt-unix lwt))

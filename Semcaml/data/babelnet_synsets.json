@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bn:0001",
+    "lemmas": ["bank", "financial institution"],
+    "pos": "noun",
+    "gloss": "a financial institution that accepts deposits and channels the money into lending activities"
+  },
+  {
+    "id": "bn:0002",
+    "lemmas": ["bank", "river bank"],
+    "pos": "noun",
+    "gloss": "sloping land (especially the slope beside a body of water)"
+  },
+  {
+    "id": "bn:0003",
+    "lemmas": ["rock", "stone"],
+    "pos": "noun",
+    "gloss": "a naturally occurring solid aggregate of minerals"
+  },
+  {
+    "id": "bn:0004",
+    "lemmas": ["rock", "rock music"],
+    "pos": "noun",
+    "gloss": "a form of popular music characterized by a strong beat and simple melodies"
+  }
+]
